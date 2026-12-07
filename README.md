@@ -11,6 +11,8 @@
 [![GainSec](https://img.shields.io/badge/GainSec-dreamprojector-12544F?logo=github)](https://github.com/GainSec/Little-Tikes-DreamProjector-Reverse-Engineering)
 [![JK-dream](https://img.shields.io/badge/John--K-dreamsmith-2A835F?logo=github)](https://github.com/John-K/LittleTikesDreamProjector)
 [![JK-codec](https://img.shields.io/badge/John--K-a1800--codec-2A835F?logo=github)](https://github.com/John-K/a1800_codec)
+[![A1800-WebCoder](https://img.shields.io/badge/A1800-WebCoder-092328?logo=github)](https://mtkimmins.github.io/A1800-webcoder/)
+[![LTSDM-Web-Compiler](https://img.shields.io/badge/LTSDM--Web--Compiler-092328?logo=github)](https://mtkimmins.github.io/LTSDM-modder/)
 
 ![License](https://img.shields.io/badge/License-GPL--3.0-blue)
 [![YT](https://img.shields.io/badge/YouTube-red?logo=youtube)](https://youtu.be/TxU2IYq_FqY)
