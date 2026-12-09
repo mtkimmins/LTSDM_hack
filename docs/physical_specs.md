@@ -88,11 +88,11 @@ This document will house the numerical values of dimensional measurements for th
 * Gold finger width = 1.5mm
 * Gold finger height = 7.4mm
 * Gold finger margin between fingers = 0.4mm
-* Gold finger-exge margin left = ~1.4mm
+* Gold finger-edge margin left = ~1.4mm
 * Gold ginger-edge margin right = 1.6mm
 * P25D80SH pin solder length = 2.5mm
 * Copper well x from left edge to well center = 5.6mm
-* Copper well y from too edge to well center = 1.5mm
+* Copper well y from top edge to well center = 1.5mm
 * Copper well diameter = ~0.7mm
 * PCB thickness (just board, no components) = 
 1.4mm
