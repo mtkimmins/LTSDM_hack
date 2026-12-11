@@ -75,7 +75,7 @@ This document will house the numerical values of dimensional measurements for th
 * Top side height = 11.1mm
 * Bottom width = 12.1mm
 * Total PCB height = 19.9mm
-* Rounded corners of Bottom = 7.0mm
+* Rounded corners of Bottom = ~2.0mm radius (re-measured 2026-12-11; the earlier 7.0mm value was taken with the caliper depth rod, which measures straight-line depth, not a curve radius, and is not correct)
 * Small hole diameter = ~2.0mm
 * Small hole-edge top margin = 2.2mm
 * Small hole-edge left matgin = 1.6mm
@@ -88,14 +88,16 @@ This document will house the numerical values of dimensional measurements for th
 * Gold finger width = 1.5mm
 * Gold finger height = 7.4mm
 * Gold finger margin between fingers = 0.4mm
-* Gold finger-edge margin left = ~1.4mm
+* Gold finger-exge margin left = ~1.4mm
 * Gold ginger-edge margin right = 1.6mm
+* P25D80SH IC body length = 4.6mm (measured 2026-12-11)
+* P25D80SH IC body width = 3.5mm (measured 2026-12-11)
 * P25D80SH pin solder length = 2.5mm
 * Copper well x from left edge to well center = 5.6mm
-* Copper well y from top edge to well center = 1.5mm
+* Copper well y from too edge to well center = 1.5mm
 * Copper well diameter = ~0.7mm
 * PCB thickness (just board, no components) = 
-1.4mm
+1.4mm (as measured; manufacture thickness decided 2026-12-09: order 1.6mm, the standard card-edge nominal, since the projector sockets look identical to the PATIKIL flasher-shield socket)
 * PCB thickness total (bottom to top surface of P25D80SH = 2.9mm
 > [!Note]
 > There is one capacitor adjacent to the P25D80SH chip on the PCB. Read value with multimeter with capacitance setting.
