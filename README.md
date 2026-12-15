@@ -44,7 +44,7 @@
 
   These drawbacks have led to many parents abandoning or returning the LTSDM for other audiovisual products, like [Yoto](https://ca.yotoplay.com/).
 
-  Despite these valid criticisms, I retain a vision of making personalized stories for my own children. As a byproduct of my effort, I believe that any success from this effort is to be shared, and that others may benefit in the same way easier than starting from scratch.
+  Despite these valid criticisms, I retain a vision of making personalized stories for my own children using the methods provided by the LTSDM. As a byproduct of my effort, I believe that any success from this effort is to be shared, and that others may benefit in the same way easier than starting from scratch.
 
   I aim to allow any parent, caregiver, or individual to design and build their own custom cartridges compatible with the LTSDM, permitting personalized audiovisual media to be depicted by their projector.
 </body>
