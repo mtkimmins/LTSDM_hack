@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ltsdm-cartridge")(type "KiCad")(uri "${KIPRJMOD}/ltsdm-cartridge.pretty")(options "")(descr "LTSDM cartridge project footprints"))
+)

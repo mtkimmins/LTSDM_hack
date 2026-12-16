@@ -1,0 +1,60 @@
+** Drc report for ltsdm-cartridge.kicad_pcb **
+** Created on 2026-12-15 08:24:46 **
+
+** Found 14 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(12.6000 mm, 9.0800 mm): Footprint C1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(5.8500 mm, 8.7000 mm): Footprint U1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(2.6000 mm, 3.2000 mm): Footprint H_SMALL
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(5.6000 mm, 1.5000 mm): Footprint <no reference designator>
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(7.1600 mm, 19.9000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(10.7000 mm, 3.0000 mm): Footprint H_LARGE
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(3.2001 mm, 17.9000 mm): Arc on Edge.Cuts
+    @(3.3500 mm, 16.2000 mm): Pad 1 [SO] of J1 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(11.3000 mm, 19.9000 mm): Line on Edge.Cuts
+    @(5.8900 mm, 16.2000 mm): Pad 2 [CS] of J1 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(11.3000 mm, 19.9000 mm): Line on Edge.Cuts
+    @(8.4300 mm, 16.2000 mm): Pad 3 [SCLK] of J1 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(11.3000 mm, 17.9000 mm): Arc on Edge.Cuts
+    @(10.9700 mm, 16.2000 mm): Pad 4 [SI] of J1 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(3.2001 mm, 17.9000 mm): Arc on Edge.Cuts
+    @(3.3500 mm, 16.2000 mm): Pad 5 [GND] of J1 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(11.3000 mm, 19.9000 mm): Line on Edge.Cuts
+    @(5.8900 mm, 16.2000 mm): Pad 6 [GND] of J1 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(11.3000 mm, 19.9000 mm): Line on Edge.Cuts
+    @(8.4300 mm, 16.2000 mm): Pad 7 [+3V3] of J1 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; Severity: error
+    @(11.3000 mm, 17.9000 mm): Arc on Edge.Cuts
+    @(10.9700 mm, 16.2000 mm): Pad 8 [+3V3] of J1 on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
