@@ -60,7 +60,7 @@
 The project consists of reverse engineering all aspects of an LTSDM cartridge to allow for fully customizable narratives. These aspects are divided into **Data**, **Case**, **Circuitry**, and **Film**.
 
 ![data](https://img.shields.io/badge/Data-Light_table_investigation-092328)
-![[case](https://img.shields.io/badge/Case-Measurements_in_progress-12544F)](https://cad.onshape.com/documents/4850f84e2c0b7173a3334833/w/9fd88bd07d60816dd0879c62/e/c7c9a6f55260195c4d7220c2?renderMode=0&uiState=6b34032fe959146899daa189)
+![case](https://img.shields.io/badge/Case-Measurements_in_progress-12544F)
 ![circuitry](https://img.shields.io/badge/Circuitry-PCB_sent_for_printing-2A835F)
 ![film](https://img.shields.io/badge/Film-Test_1_printed-8BBB92)
 
